@@ -1,0 +1,67 @@
+# Smithery manifest for Cost Seg Smart MCP server.
+# Hosted at https://costsegsmart.com/mcp (Streamable HTTP transport).
+# See README.md for tool descriptions and installation examples.
+
+name: cost-seg-smart
+displayName: Cost Seg Smart
+version: 1.0.0
+description: |
+  Get IRS-defensible cost segregation study pricing and generate Stripe
+  checkout URLs for real estate investors. Powers W-2 + STR loophole
+  workflows, multifamily and commercial property tax acceleration, and
+  Form 3115 lookback studies. Useful for CPAs, fractional CFOs, real
+  estate investors, and tax-software workflows.
+
+# Hosted (remote) server — Smithery lists the URL, doesn't deploy code
+runtime: remote
+transport: streamable-http
+endpoint: https://costsegsmart.com/mcp
+
+# Tools exposed by the server (matches GET /mcp discovery response)
+tools:
+  - name: get_cost_seg_quote
+    description: |
+      Get the price of a cost segregation study for a specific property plus
+      Year-1 deduction and tax savings estimates. No engine run, safe to call
+      cheaply. Returns study_cost (USD), deduction_estimate_year_one,
+      tax_savings_year_one (if tax_bracket provided), and roi_multiple.
+  - name: get_cost_seg_payment_link
+    description: |
+      Generate a Stripe Checkout URL the buyer can click to purchase a study.
+      Returns payment_link_url, study_cost, and a liability disclaimer naming
+      the calling agent. Always confirm price with the buyer before calling.
+
+categories:
+  - tax
+  - real-estate
+  - commerce
+  - finance
+
+keywords:
+  - cost-segregation
+  - depreciation
+  - tax
+  - real-estate
+  - macrs
+  - bonus-depreciation
+  - stripe
+  - airbnb
+  - str-loophole
+  - form-3115
+
+# Optional: declare what user-provided configuration the server needs.
+# This server requires NONE — it's a public commercial endpoint that any
+# agent can call without API keys or auth.
+configSchema:
+  type: object
+  properties: {}
+
+# Links
+homepage: https://costsegsmart.com
+repository: https://github.com/jonhersh/cost-seg-smart-mcp
+documentation: https://costsegsmart.com/llms-commerce.txt
+support: mailto:support@costsegsmart.com
+ucp_profile: https://costsegsmart.com/.well-known/ucp
+
+license: MIT
+author: Cost Seg Smart
