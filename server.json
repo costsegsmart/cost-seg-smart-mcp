@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "com.costsegsmart/cost-seg-smart",
+  "description": "Cost segregation study pricing and Year-1 depreciation/tax-savings estimates for US properties.",
+  "version": "1.0.0",
+  "websiteUrl": "https://costsegsmart.com",
+  "repository": {
+    "url": "https://github.com/jonhersh/cost-seg-smart-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://costsegsmart.com/mcp"
+    }
+  ]
+}
