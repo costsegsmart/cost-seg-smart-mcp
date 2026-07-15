@@ -43,10 +43,10 @@ cheaply and repeatedly.
   "property_type": "str",
   "property_type_label": "Short-Term Rental",
   "purchase_price": 750000,
-  "study_cost": 895,
+  "study_cost": 995,
   "deduction_estimate_year_one": 184500,
   "tax_savings_year_one": 59040,
-  "roi_multiple": 66,
+  "roi_multiple": 59,
   "currency": "USD"
 }
 ```
@@ -63,6 +63,10 @@ and emailed within 1 hour.
 payment link.**
 
 ---
+
+## Docs
+
+Full landing page + per-client install guides: https://costsegsmart.com/mcp-server/
 
 ## Install
 
