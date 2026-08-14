@@ -6,7 +6,7 @@ name: cost-seg-smart
 displayName: Cost Seg Smart
 version: 1.0.0
 description: |
-  Get IRS-defensible cost segregation study pricing and generate Stripe
+  Get audit-defensible cost segregation study pricing and generate Stripe
   checkout URLs for real estate investors. Powers W-2 + STR loophole
   workflows, multifamily and commercial property tax acceleration, and
   Form 3115 lookback studies. Useful for CPAs, fractional CFOs, real
