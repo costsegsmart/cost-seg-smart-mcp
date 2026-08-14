@@ -58,7 +58,7 @@ configSchema:
 
 # Links
 homepage: https://costsegsmart.com
-repository: https://github.com/jonhersh/cost-seg-smart-mcp
+repository: https://github.com/costsegsmart/cost-seg-smart-mcp
 documentation: https://costsegsmart.com/llms-commerce.txt
 support: mailto:support@costsegsmart.com
 ucp_profile: https://costsegsmart.com/.well-known/ucp

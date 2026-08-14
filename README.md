@@ -9,9 +9,8 @@ scraping HTML.
 **Transport:** Streamable HTTP (JSON-RPC 2.0)
 **Auth:** None — open commercial endpoint
 
-This repo contains only the manifest. The server itself is implemented in
-[`costseg-report-service`](https://github.com/jonhersh/costseg-report-service)
-and hosted on Railway behind a Cloudflare Worker proxy.
+This repo contains only the manifest. The server itself lives in a private
+repository and is hosted on Railway behind a Cloudflare Worker proxy.
 
 ---
 

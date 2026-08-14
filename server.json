@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "websiteUrl": "https://costsegsmart.com",
   "repository": {
-    "url": "https://github.com/jonhersh/cost-seg-smart-mcp",
+    "url": "https://github.com/costsegsmart/cost-seg-smart-mcp",
     "source": "github"
   },
   "remotes": [
