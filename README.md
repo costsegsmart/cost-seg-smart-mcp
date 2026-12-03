@@ -134,8 +134,9 @@ field — please use accurate values.
 `multifamily_small`, `multifamily`, `multifamily5`, `office`, `retail`,
 `industrial`, `mixed_use`, `medical_office`, `restaurant`
 
-Price range: $495 to $13,995 depending on type and purchase price.
-$25M+ properties route to a custom-quote email path.
+Price range: $495 to $9,995 depending on type and purchase price.
+Above the published fee schedule (single-family / STR / condo above $10M,
+every other type above $25M) a property routes to a custom-quote email path.
 
 ---
 
