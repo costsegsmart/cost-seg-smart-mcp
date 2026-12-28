@@ -55,8 +55,9 @@ cheaply and repeatedly.
 Generates a Stripe Checkout URL the buyer can click to purchase the study.
 Carries full property metadata + an explicit liability disclaimer naming the
 agent ("Order prepared by [agent] on behalf of the cardholder..."). Buyer
-completes payment in their browser; the report is generated automatically
-and emailed within 1 hour.
+completes payment in their browser. Most residential studies are emailed within
+2–3 business days once the documents are in, and most commercial studies within
+3 to 5 business days.
 
 **Always confirm the `study_cost` with the human buyer before generating a
 payment link.**
